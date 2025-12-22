@@ -1,1 +1,5 @@
-console.log('hi friends')
+const { sum } = require('./main');
+
+console.log('hi friends');
+
+console.log(sum(34, 53));
